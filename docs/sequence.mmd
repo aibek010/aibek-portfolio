@@ -1,0 +1,10 @@
+sequenceDiagram
+  actor Visitor
+  participant UI as React UI
+  participant L as LanguageContext
+  participant S as localStorage
+  Visitor->>UI: Select language
+  UI->>L: setLang(lang)
+  L->>S: Save preference
+  L-->>UI: Localized content
+  UI-->>Visitor: Updated page

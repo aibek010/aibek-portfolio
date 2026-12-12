@@ -1,0 +1,1 @@
+Project source: student coursework; no additional redistribution license asserted. Third-party packages retain their own licenses. See package.json and package-lock.json; lucide-react icons are distributed under ISC license (consult installed package notices). Generated decorative graphics are not documentary photographs.

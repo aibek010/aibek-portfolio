@@ -1,0 +1,1 @@
+Original exported source after A1-A5 fixes, before later manual assistant changes. No final commit ID available. Diagram source added for submission. Third-party license notices should be verified from installed packages; no new license is asserted for student content.

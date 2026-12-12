@@ -1,0 +1,1 @@
+export function runTerminalCommand(command: string, output: Record<string, string>, unknown: string): string { const normalized = command.trim().toLocaleLowerCase(); if (normalized === 'clear') return ''; return output[normalized] ?? unknown; }
